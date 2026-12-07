@@ -1,53 +1,134 @@
-# NYC 311 Service Requests: Do Response Times Differ Across Neighborhoods?
+<p align="center">
+  <img src="assets/banner.png" alt="Urban Intelligence — NYC 311 Service Analytics" width="100%">
+</p>
 
-## Central question
-Do response and resolution times for the same type of 311 complaint differ across NYC boroughs and neighborhoods, and what factors help explain the differences?
+# Urban Intelligence
+### NYC 311 Service Analytics
 
-This project focuses on one complaint type, **Noise - Residential** (NYPD), so that areas are compared like with like.
+*Investigating urban service disparities through large-scale data
+processing, statistical modelling and data visualisation.*
 
-### Sub-questions
-1. How long do requests take to close, by area (borough and community board)?
-2. Do gaps between areas persist within the same complaint type and agency, and across time?
-3. How do resolution times vary by month, year, and day of week?
-4. What does "closed" mean? 
-5. Are slower areas associated with neighborhood income or demographics?
+![Python](https://img.shields.io/badge/Python-E8EFE9?style=flat-square&logo=python)
+![DuckDB](https://img.shields.io/badge/DuckDB-E8EFE9?style=flat-square)
+![SQL](https://img.shields.io/badge/SQL-E8EFE9?style=flat-square)
+![Parquet](https://img.shields.io/badge/Parquet-E8EFE9?style=flat-square)
+![Tableau](https://img.shields.io/badge/Tableau-E8EFE9?style=flat-square)
+![Status](https://img.shields.io/badge/Status-In_Development-D9E7DD?style=flat-square)
+
+---
+
+## Overview
+
+Urban Intelligence is an independent applied data science project
+examining geographical, temporal and socioeconomic differences
+in NYC residential noise complaint closure times.
+
+The project combines large-scale public sector data with US Census
+income estimates to investigate patterns in urban service delivery.
 
 ## Dataset
-- **Source:** [NYC Open Data: 311 Service Requests from 2020 to Present](https://data.cityofnewyork.us/Social-Services/311-Service-Requests-from-2020-to-Present/erm2-nwe9/about_data)
-- **Original size:** approx. 22 million rows and 44 columns.
-- **Data extracted on:** 09 Oct 2026
-- **Income data:** median household income by ZIP Code Tabulation Area (table B19013) from the [US Census Bureau American Community Survey](https://data.census.gov), 2020-2024 5-year estimates, downloaded with `scripts/05_download_census.py` (requires a free Census API key).
 
-### Initial filtering
-I used the query function on the NYC Open Data website to:
-- Remove columns not relevant to the research question (11 columns kept).
-- Keep requests created from **January 2023 to December 2025**. Requests from
-  2020-2022 were excluded because of pandemic-related distortions, and 2026 was
-  excluded because it is an incomplete year.
+| Metric | Value |
+|---|---:|
+| Original source records | Approx. 22 million |
+| Filtered source records | Approx. 10 million |
+| Analysed residential noise requests | 1,139,517 |
+| Regression observations | 199,739 |
+| Study period | 2023–2025 |
 
-After these changes the dataset contains approx. 10 million rows and 11 columns.
+**Data sources**
 
-## Tools
-- Python (cleaning, statistics)
-- SQL / DuckDB (analysis)
-  * DuckDB because the analysis is single-user and runs locally on a laptop
-- Tableau Public (visualization)
-- GitHub (version control)
+- [NYC Open Data — 311 Service Requests](https://data.cityofnewyork.us/Social-Services/311-Service-Requests-from-2020-to-Present/erm2-nwe9/about_data)
+- [US Census Bureau — American Community Survey](https://data.census.gov/)
 
-## Project structure
-- `data/`: raw and processed data (not tracked in Git because of file size)
-- `scripts/`: Python scripts for conversion, cleaning and running SQL
-- `sql/`: SQL queries, one per sub-question
-- `notebooks/`: exploratory notebooks
-- `results/`: small aggregated result tables
-- `visuals/`: dashboard and charts
-- `report/`: final report and presentation
+## Key Findings
 
-## Status
-Data cleaned; SQL analysis in progress.
+- Median closure times in the Bronx are approximately 2.54 times
+  those in Manhattan.
+- Geographic disparities persist after controlling for income
+  and temporal characteristics.
+- The relationship between income and closure time weakens
+  substantially after accounting for borough differences.
+- Longer closure times are associated with fewer recorded
+  interventions.
 
-## Limitations (to be completed)
-- Complaint volume reflects who chooses to report, not necessarily where problems exist.
-- "Closed" does not always mean "resolved" (sub-question 4).
-- Findings describe associations not causes.
-- Results cover one complaint type, so they may not apply to other 311 services.
+These findings describe statistical associations, not causal effects.
+
+## Technical Architecture
+
+```mermaid
+flowchart TD
+    A[NYC Open Data] --> C[Python and DuckDB]
+    C --> D[Parquet Storage]
+    D --> E[SQL Analytics]
+    B[US Census API] --> F[Statistical Modelling]
+    D --> F
+    E --> G[Tableau Visualisation]
+    F --> G
+```
+
+## Visual Analytics
+
+### Geographic disparities in closure times
+
+![Borough comparison](visuals/01_borough_closure_times.png)
+
+### Temporal trends
+
+![Monthly trends](visuals/02_monthly_closure_trends.png)
+
+### Closure outcomes
+
+![Closure outcomes](visuals/03_closure_outcomes.png)
+
+## Analytical Methodology
+
+- Large-scale data filtering and validation
+- CSV-to-Parquet conversion
+- SQL aggregation and percentile analysis
+- US Census API integration
+- Spearman correlation analysis
+- Multivariate log-linear regression
+- Clustered standard errors and sensitivity analysis
+
+## Research Findings
+
+The complete analytical findings and limitations are available
+in the [research documentation](report/findings.md).
+
+## Development Roadmap
+
+- [x] Data acquisition and cleaning
+- [x] DuckDB analytical pipeline
+- [x] SQL-based exploratory analysis
+- [x] Socioeconomic statistical analysis
+- [x] Multivariate regression
+- [ ] Interactive Tableau dashboards
+- [ ] Time series forecasting
+- [ ] Machine learning and anomaly detection
+- [ ] Geospatial analytics
+- [ ] Automated data ingestion and testing
+- [ ] Final research report
+
+## Limitations
+
+Complaint records reflect reporting behaviour, not necessarily
+the actual distribution of noise incidents.
+
+Time to administrative closure does not necessarily measure
+police arrival or successful problem resolution.
+
+The analysis focuses on residential noise complaints and should
+not be generalised to all municipal services.
+
+## Author
+
+**Marcela Poli**
+
+Data Science · Artificial Intelligence · Data Engineering
+
+[LinkedIn](https://www.linkedin.com/in/marcela-salomoni-poli-996b56354)
+
+## License
+
+MIT License
