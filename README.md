@@ -71,15 +71,15 @@ flowchart TD
 
 ### Geographic disparities in closure times
 
-![Borough comparison](visuals/01_borough_closure_times.png)
+![Borough comparison](visuals/tableau/01_borough_closure_times.png01_borough_closure_times.png)
 
 ### Temporal trends
 
-![Monthly trends](visuals/02_monthly_closure_trends.png)
+![Monthly trends](visuals/tableau/02_monthly_closure_trends.png02_monthly_closure_trends.png)
 
 ### Closure outcomes
 
-![Closure outcomes](visuals/03_closure_outcomes.png)
+![Closure outcomes](visuals/tableau/03_closure_outcomes.png03_closure_outcomes.png)
 
 ## Analytical Methodology
 
