@@ -1,0 +1,755 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20263.26.1120.1648                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='80dd6c6736772a850199c04e548396ee634a9f77e8a33724fc9522f9959ceaa4' _.fcp.WorkbookFingerprinting.true...creator-author-id='80dd6c6736772a850199c04e548396ee634a9f77e8a33724fc9522f9959ceaa4' _.fcp.WorkbookFingerprinting.true...creator-license-type='public' _.fcp.WorkbookFingerprinting.true...creator-machine-id='a47437a22f4ef513efb3679e1e74af65e0711c98b0b5a38b8c22446af0f1b0fd' _.fcp.WorkbookFingerprinting.true...license-type='public' _.fcp.WorkbookFingerprinting.true...machine-id='a47437a22f4ef513efb3679e1e74af65e0711c98b0b5a38b8c22446af0f1b0fd' original-version='18.1' source-build='2026.3.2 (20263.26.1120.1648)' source-platform='mac' version='18.1' xml:base='https://public.tableau.com' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+  </document-format-change-manifest>
+  <repository-location id='01-BoroughClosureTimes' path='/workbooks' revision='1.0' />
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource hasconnection='false' inline='true' name='Parameters' version='18.1'>
+      <aliases enabled='yes' />
+      <column caption='Closure metric' datatype='string' name='[Parameter 6057353207607296]' param-domain-type='list' role='measure' type='nominal' value='&quot;Median&quot;'>
+        <calculation class='tableau' formula='&quot;Median&quot;' />
+        <members>
+          <member value='&quot;Median&quot;' />
+          <member value='&quot;90th percentile&quot;' />
+        </members>
+      </column>
+    </datasource>
+    <datasource caption='01_resolution_by_borough' inline='true' name='federated.0kc3r4n0kfwcdf1fv1zeb03m7uit' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='01_resolution_by_borough' name='textscan.1bym1u41a2q3cf15qfcbw09t1k2a'>
+            <connection class='textscan' directory='/Users/marcelasalomonipoli/nyc-311-urban-intelligence/results' filename='01_resolution_by_borough.csv' password='' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1bym1u41a2q3cf15qfcbw09t1k2a' name='01_resolution_by_borough.csv' table='[01_resolution_by_borough#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_IE' separator=','>
+            <column datatype='string' name='borough' ordinal='0' />
+            <column datatype='integer' name='n_requests' ordinal='1' />
+            <column datatype='real' name='median_hours' ordinal='2' />
+            <column datatype='real' name='p90_hours' ordinal='3' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[01_resolution_by_borough.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;€&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_IE&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>borough</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[borough]</local-name>
+            <parent-name>[01_resolution_by_borough.csv]</parent-name>
+            <remote-alias>borough</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[01_resolution_by_borough.csv_E901B70DE63C4E558ABB5FABFBA67225]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>n_requests</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[n_requests]</local-name>
+            <parent-name>[01_resolution_by_borough.csv]</parent-name>
+            <remote-alias>n_requests</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[01_resolution_by_borough.csv_E901B70DE63C4E558ABB5FABFBA67225]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>median_hours</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[median_hours]</local-name>
+            <parent-name>[01_resolution_by_borough.csv]</parent-name>
+            <remote-alias>median_hours</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[01_resolution_by_borough.csv_E901B70DE63C4E558ABB5FABFBA67225]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>p90_hours</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[p90_hours]</local-name>
+            <parent-name>[01_resolution_by_borough.csv]</parent-name>
+            <remote-alias>p90_hours</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[01_resolution_by_borough.csv_E901B70DE63C4E558ABB5FABFBA67225]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Selected Closure Hours' datatype='real' name='[Calculation_6057353208442881]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='CASE [Parameters].[Parameter 6057353207607296]&#10;WHEN &quot;Median&quot; THEN [median_hours]&#10;WHEN &quot;90th percentile&quot; THEN [p90_hours]&#10;END' />
+      </column>
+      <column caption='Borough Highlight' datatype='string' name='[Calculation_6057353210818562]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IF [borough] = &quot;BRONX&quot; THEN &quot;Bronx&quot;&#10;ELSE &quot;Other boroughs&quot;&#10;END' />
+      </column>
+      <column caption='01_resolution_by_borough.csv' datatype='table' name='[__tableau_internal_object_id__].[01_resolution_by_borough.csv_E901B70DE63C4E558ABB5FABFBA67225]' role='measure' type='quantitative' />
+      <column caption='Borough' datatype='string' name='[borough]' role='dimension' type='nominal'>
+        <aliases>
+          <alias key='&quot;BRONX&quot;' value='Bronx' />
+          <alias key='&quot;BROOKLYN&quot;' value='Brooklyn' />
+          <alias key='&quot;MANHATTAN&quot;' value='Manhattan' />
+          <alias key='&quot;QUEENS&quot;' value='Queens' />
+          <alias key='&quot;STATEN ISLAND&quot;' value='Staten Island' />
+        </aliases>
+      </column>
+      <column caption='Median Hours' datatype='real' name='[median_hours]' role='measure' type='quantitative' />
+      <column caption='N Requests' datatype='integer' name='[n_requests]' role='measure' type='quantitative' />
+      <column caption='P90 Hours' datatype='real' name='[p90_hours]' role='measure' type='quantitative' />
+      <column-instance column='[Calculation_6057353210818562]' derivation='None' name='[none:Calculation_6057353210818562:nk]' pivot='key' type='nominal' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='/var/folders/y_/0g90wvzj0hzdhgkrptnrm4wc0000gn/T/tableau-temp/#TableauTemp_0dpszwx1ywwsc110xzq7x14vycvf.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='12/07/2026 09:05:37 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>borough</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[borough]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>borough</remote-alias>
+              <ordinal>0</ordinal>
+              <family>01_resolution_by_borough.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[01_resolution_by_borough.csv_E901B70DE63C4E558ABB5FABFBA67225]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>n_requests</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[n_requests]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>n_requests</remote-alias>
+              <ordinal>1</ordinal>
+              <family>01_resolution_by_borough.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[01_resolution_by_borough.csv_E901B70DE63C4E558ABB5FABFBA67225]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>median_hours</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[median_hours]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>median_hours</remote-alias>
+              <ordinal>2</ordinal>
+              <family>01_resolution_by_borough.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[01_resolution_by_borough.csv_E901B70DE63C4E558ABB5FABFBA67225]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>p90_hours</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[p90_hours]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>p90_hours</remote-alias>
+              <ordinal>3</ordinal>
+              <family>01_resolution_by_borough.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[01_resolution_by_borough.csv_E901B70DE63C4E558ABB5FABFBA67225]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-aliased-fields='true' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:Calculation_6057353210818562:nk]' type='palette'>
+            <map to='#006699'>
+              <bucket>&quot;Other boroughs&quot;</bucket>
+            </map>
+            <map to='#08916d'>
+              <bucket>&quot;Bronx&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Ireland&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <datasource-dependencies datasource='Parameters'>
+        <column caption='Closure metric' datatype='string' name='[Parameter 6057353207607296]' param-domain-type='list' role='measure' type='nominal' value='&quot;Median&quot;'>
+          <calculation class='tableau' formula='&quot;Median&quot;' />
+        </column>
+      </datasource-dependencies>
+      <object-graph>
+        <objects>
+          <object caption='01_resolution_by_borough.csv' id='01_resolution_by_borough.csv_E901B70DE63C4E558ABB5FABFBA67225'>
+            <properties context=''>
+              <relation connection='textscan.1bym1u41a2q3cf15qfcbw09t1k2a' name='01_resolution_by_borough.csv' table='[01_resolution_by_borough#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_IE' separator=','>
+                  <column datatype='string' name='borough' ordinal='0' />
+                  <column datatype='integer' name='n_requests' ordinal='1' />
+                  <column datatype='real' name='median_hours' ordinal='2' />
+                  <column datatype='real' name='p90_hours' ordinal='3' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='01- Borough Closure Times'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run><![CDATA[Closure times across NYC boroughs
+<[Parameters].[Parameter 6057353207607296]>
+]]></run>
+            <run fontcolor='#555555' fontsize='10'>Residential noise complaints | 2023-2025</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='01_resolution_by_borough' name='federated.0kc3r4n0kfwcdf1fv1zeb03m7uit' />
+            <datasource name='Parameters' />
+          </datasources>
+          <datasource-dependencies datasource='Parameters'>
+            <column caption='Closure metric' datatype='string' name='[Parameter 6057353207607296]' param-domain-type='list' role='measure' type='nominal' value='&quot;Median&quot;'>
+              <calculation class='tableau' formula='&quot;Median&quot;' />
+            </column>
+          </datasource-dependencies>
+          <datasource-dependencies datasource='federated.0kc3r4n0kfwcdf1fv1zeb03m7uit'>
+            <column caption='Selected Closure Hours' datatype='real' name='[Calculation_6057353208442881]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='CASE [Parameters].[Parameter 6057353207607296]&#10;WHEN &quot;Median&quot; THEN [median_hours]&#10;WHEN &quot;90th percentile&quot; THEN [p90_hours]&#10;END' />
+            </column>
+            <column caption='Borough Highlight' datatype='string' name='[Calculation_6057353210818562]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [borough] = &quot;BRONX&quot; THEN &quot;Bronx&quot;&#10;ELSE &quot;Other boroughs&quot;&#10;END' />
+            </column>
+            <column-instance column='[Calculation_6057353208442881]' derivation='Avg' name='[avg:Calculation_6057353208442881:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[median_hours]' derivation='Avg' name='[avg:median_hours:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[p90_hours]' derivation='Avg' name='[avg:p90_hours:qk]' pivot='key' type='quantitative' />
+            <column caption='Borough' datatype='string' name='[borough]' role='dimension' type='nominal'>
+              <aliases>
+                <alias key='&quot;BRONX&quot;' value='Bronx' />
+                <alias key='&quot;BROOKLYN&quot;' value='Brooklyn' />
+                <alias key='&quot;MANHATTAN&quot;' value='Manhattan' />
+                <alias key='&quot;QUEENS&quot;' value='Queens' />
+                <alias key='&quot;STATEN ISLAND&quot;' value='Staten Island' />
+              </aliases>
+            </column>
+            <column caption='Median Hours' datatype='real' name='[median_hours]' role='measure' type='quantitative' />
+            <column caption='N Requests' datatype='integer' name='[n_requests]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_6057353210818562]' derivation='None' name='[none:Calculation_6057353210818562:nk]' pivot='key' type='nominal' />
+            <column-instance column='[borough]' derivation='None' name='[none:borough:nk]' pivot='key' type='nominal' />
+            <column caption='P90 Hours' datatype='real' name='[p90_hours]' role='measure' type='quantitative' />
+            <column-instance column='[n_requests]' derivation='Sum' name='[sum:n_requests:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <natural-sort column='[federated.0kc3r4n0kfwcdf1fv1zeb03m7uit].[none:borough:nk]' direction='DESC' />
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.0kc3r4n0kfwcdf1fv1zeb03m7uit].[avg:Calculation_6057353208442881:qk]' scope='cols' value='Closure time (hours)' />
+          </style-rule>
+          <style-rule element='tooltip'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-disallow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.0kc3r4n0kfwcdf1fv1zeb03m7uit].[none:Calculation_6057353210818562:nk]' />
+              <tooltip column='[federated.0kc3r4n0kfwcdf1fv1zeb03m7uit].[sum:n_requests:qk]' />
+              <tooltip column='[federated.0kc3r4n0kfwcdf1fv1zeb03m7uit].[avg:median_hours:qk]' />
+              <tooltip column='[federated.0kc3r4n0kfwcdf1fv1zeb03m7uit].[avg:p90_hours:qk]' />
+            </encodings>
+            <customized-tooltip show-buttons='false'>
+              <formatted-text>
+                <run bold='true' fontcolor='#499894' fontname='Benton Sans Book' fontsize='14'><![CDATA[<[federated.0kc3r4n0kfwcdf1fv1zeb03m7uit].[none:borough:nk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#555555' fontname='Benton Sans Book'>Residential noise complaints | 2023–2025</run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#000000' fontname='Benton Sans Book' fontsize='11'>Total requests: </run>
+                <run bold='true' fontcolor='#000000' fontname='Benton Sans Book' fontsize='11'><![CDATA[<[federated.0kc3r4n0kfwcdf1fv1zeb03m7uit].[sum:n_requests:qk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#000000' fontname='Benton Sans Book' fontsize='11'>Median closure time: </run>
+                <run bold='true' fontcolor='#000000' fontname='Benton Sans Book' fontsize='11'><![CDATA[<[federated.0kc3r4n0kfwcdf1fv1zeb03m7uit].[avg:median_hours:qk]> hours]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#000000' fontname='Benton Sans Book' fontsize='11'>90th percentile: </run>
+                <run bold='true' fontcolor='#000000' fontname='Benton Sans Book' fontsize='11'><![CDATA[<[federated.0kc3r4n0kfwcdf1fv1zeb03m7uit].[avg:p90_hours:qk]> hours]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#555555' fontname='Benton Sans Book' fontsize='9'>Closure time represents administrative closure, not necessarily successful resolution.</run>
+              </formatted-text>
+            </customized-tooltip>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#76b7b2' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0kc3r4n0kfwcdf1fv1zeb03m7uit].[none:borough:nk]</rows>
+        <cols>[federated.0kc3r4n0kfwcdf1fv1zeb03m7uit].[avg:Calculation_6057353208442881:qk]</cols>
+        <mark-labels>
+          <mark-label id='0' label-state='on'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields>
+                    <field>[federated.0kc3r4n0kfwcdf1fv1zeb03m7uit].[avg:Calculation_6057353208442881:qk]</field>
+                  </x-fields>
+                  <y-fields>
+                    <field>[federated.0kc3r4n0kfwcdf1fv1zeb03m7uit].[none:borough:nk]</field>
+                  </y-fields>
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.0kc3r4n0kfwcdf1fv1zeb03m7uit].[avg:Calculation_6057353208442881:qk]</field>
+                  <field>[federated.0kc3r4n0kfwcdf1fv1zeb03m7uit].[none:borough:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>1.6000000000000001</value>
+                <value>&quot;BRONX&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='1' label-state='on'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields>
+                    <field>[federated.0kc3r4n0kfwcdf1fv1zeb03m7uit].[avg:Calculation_6057353208442881:qk]</field>
+                  </x-fields>
+                  <y-fields>
+                    <field>[federated.0kc3r4n0kfwcdf1fv1zeb03m7uit].[none:borough:nk]</field>
+                  </y-fields>
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.0kc3r4n0kfwcdf1fv1zeb03m7uit].[avg:Calculation_6057353208442881:qk]</field>
+                  <field>[federated.0kc3r4n0kfwcdf1fv1zeb03m7uit].[none:borough:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>0.69999999999999996</value>
+                <value>&quot;BROOKLYN&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='2' label-state='on'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields>
+                    <field>[federated.0kc3r4n0kfwcdf1fv1zeb03m7uit].[avg:Calculation_6057353208442881:qk]</field>
+                  </x-fields>
+                  <y-fields>
+                    <field>[federated.0kc3r4n0kfwcdf1fv1zeb03m7uit].[none:borough:nk]</field>
+                  </y-fields>
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.0kc3r4n0kfwcdf1fv1zeb03m7uit].[avg:Calculation_6057353208442881:qk]</field>
+                  <field>[federated.0kc3r4n0kfwcdf1fv1zeb03m7uit].[none:borough:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>0.63</value>
+                <value>&quot;MANHATTAN&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='3' label-state='on'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields>
+                    <field>[federated.0kc3r4n0kfwcdf1fv1zeb03m7uit].[avg:Calculation_6057353208442881:qk]</field>
+                  </x-fields>
+                  <y-fields>
+                    <field>[federated.0kc3r4n0kfwcdf1fv1zeb03m7uit].[none:borough:nk]</field>
+                  </y-fields>
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.0kc3r4n0kfwcdf1fv1zeb03m7uit].[avg:Calculation_6057353208442881:qk]</field>
+                  <field>[federated.0kc3r4n0kfwcdf1fv1zeb03m7uit].[none:borough:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>0.90000000000000002</value>
+                <value>&quot;QUEENS&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='4' label-state='on'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields>
+                    <field>[federated.0kc3r4n0kfwcdf1fv1zeb03m7uit].[avg:Calculation_6057353208442881:qk]</field>
+                  </x-fields>
+                  <y-fields>
+                    <field>[federated.0kc3r4n0kfwcdf1fv1zeb03m7uit].[none:borough:nk]</field>
+                  </y-fields>
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.0kc3r4n0kfwcdf1fv1zeb03m7uit].[avg:Calculation_6057353208442881:qk]</field>
+                  <field>[federated.0kc3r4n0kfwcdf1fv1zeb03m7uit].[none:borough:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>0.75</value>
+                <value>&quot;STATEN ISLAND&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+        </mark-labels>
+      </table>
+      <simple-id uuid='{959CDBB1-4F02-4B45-85AD-1A7BBB1B3029}' />
+    </worksheet>
+  </worksheets>
+  <windows source-height='30'>
+    <window class='worksheet' maximized='true' name='01- Borough Closure Times'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='100'>
+            <card mode='compact' param='[Parameters].[Parameter 6057353207607296]' type='parameter' />
+            <card pane-specification-id='0' param='[federated.0kc3r4n0kfwcdf1fv1zeb03m7uit].[none:Calculation_6057353210818562:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0kc3r4n0kfwcdf1fv1zeb03m7uit].[none:Calculation_6057353210818562:nk]</field>
+            <field>[federated.0kc3r4n0kfwcdf1fv1zeb03m7uit].[none:borough:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{3D194199-C1CB-439F-AEBC-1A6400193C5F}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='358' name='01- Borough Closure Times' width='384'>
+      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
+      a4cZIk5OTixfvpxvfvObOviPIv39DikARIZYY2MjX3zxBRaLhalTpzJhwoR+t2mz2SgtLaWw
+      sBA/Pz/Cw8Nv+JCYjFx9/Q4pAEREDEo3gUVEDEoBICJiUAoAERGDUgCIiBiUAkBExKAUACIi
+      BqUAEBExKAWAiIhBKQBERAxKASAiYlAKABERg1IAiIgYlAJARMSgFAAiIgalABARMSgFgIiI
+      QSkAREQMSgEgImJQCgAREYNSAIiIGJQCQETEoBQAIiIGpQAQETEoBYCIiEEpAEREDEoBICJi
+      UAoAERGDUgCIiBiUAkBExKAUACIiBqUAEBExKAWAiIhBKQBERAyovr5eASAiYkRvvfWWAkBE
+      xIiysrIUACIiRmQ2mxUAIiJGc/XqVcrKyhQAIiJGU1tbS1tbmwJARMRo/P39GTNmjAJARMRo
+      nJycmDx5sgJARMSIpkyZogAQETGiFStWYLLZbLah7oiIiNxcNptNVwAiIkZkMpkUACIiRqUA
+      EBExKAWAiIhBKQBERAxKASAiYlAKABERg1IAiIgYlAJARMSgFAAiIgalABARMSgFgIiIQSkA
+      REQMSgEgImJQCgAREYNSAIiIGJQCQETEoP4/Xt+1Bu3un04AAAAASUVORK5CYII=
+    </thumbnail>
+  </thumbnails>
+</workbook>
