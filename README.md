@@ -112,7 +112,7 @@ across NYC residential noise complaints.
 
 <br>
 
-**[Explore the complete visualisation gallery →](visuals/README.md)**
+**[Explore the complete visualisation gallery →](visuals/tableau/README.md)**
 
 *Interactive Tableau dashboards are currently in development.*
 

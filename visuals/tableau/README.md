@@ -7,7 +7,7 @@ noise complaints between 2023 and 2025.
 
 **Technology:** Tableau · Python · DuckDB · SQL · Statsmodels
 
-[← Back to project overview](../README.md)
+[← Back to project overview](README.md)
 
 ---
 
@@ -18,7 +18,7 @@ noise complaints between 2023 and 2025.
 **Objective:** Compare median and 90th-percentile administrative
 closure times across the five NYC boroughs.
 
-![Borough comparison](visuals/tableau/01_borough_closure_times.png)
+![Borough comparison](01_borough_closure_times.png)
 
 **Key finding:** The Bronx exhibits substantially longer closure
 times than other boroughs, particularly Manhattan.
@@ -32,14 +32,14 @@ times than other boroughs, particularly Manhattan.
 **Objective:** Identify historical trends, seasonal fluctuations
 and changes in administrative closure times.
 
-![Monthly trends](visuals/tableau/02_monthly_closure_trends.png)
+![Monthly trends](02_monthly_closure_trends.png)
 
 ### Monthly complaint demand
 
 **Objective:** Examine changes in complaint volume and identify
 periods of unusually high demand.
 
-![Monthly demand](visuals/tableau/02_monthly_complaints_volume.png)
+![Monthly demand](02b_monthly_complaints_volume.png)
 
 ---
 
@@ -50,7 +50,7 @@ periods of unusually high demand.
 **Objective:** Investigate the association between administrative
 closure duration and recorded complaint outcomes.
 
-![Closure outcomes](visuals/tableau/03_closure_outcomes.png)
+![Closure outcomes](03_closure_outcomes.png)
 
 **Key finding:** Longer closure intervals are associated with
 a higher proportion of complaints recorded as having no evidence
@@ -77,4 +77,4 @@ Observed statistical associations do not establish causation.
 
 **Data sources:** NYC Open Data and US Census Bureau.
 
-[← Back to project overview](../README.md)
+[← Back to project overview](README.md)
