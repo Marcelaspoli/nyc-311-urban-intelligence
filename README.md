@@ -97,7 +97,7 @@ across NYC residential noise complaints.
 
 ### Monthly complaint volume
 
-![Monthly demand](visuals/tableau/02_monthly_complaints_volume.png)
+![Monthly demand](visuals/tableau/02b_monthly_complaints_volume.png)
 
 </details>
 
