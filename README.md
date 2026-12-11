@@ -69,17 +69,52 @@ flowchart TD
 
 ## Visual Analytics
 
-### Geographic disparities in closure times
+Interactive visual analytics developed in Tableau to investigate
+geographical disparities, temporal patterns and operational outcomes
+across NYC residential noise complaints.
 
-![Borough comparison](visuals/tableau/01_borough_closure_times.png01_borough_closure_times.png)
+### Featured Analysis — Geographic Disparities
 
-### Temporal trends
+<p align="center">
+  <img src="visuals/tableau/01_borough_closure_times.png" width="90%" alt="Borough closure times">
+</p>
 
-![Monthly trends](visuals/tableau/02_monthly_closure_trends.png02_monthly_closure_trends.png)
+<details>
+<summary><b>01 — Geographic Disparities</b></summary>
 
-### Closure outcomes
+### Borough-level closure times
 
-![Closure outcomes](visuals/tableau/03_closure_outcomes.png03_closure_outcomes.png)
+![Borough comparison](visuals/tableau/01_borough_closure_times.png)
+
+</details>
+
+<details>
+<summary><b>02 — Temporal Trends & Complaint Demand</b></summary>
+
+### Monthly closure trends
+
+![Monthly trends](visuals/tableau/02_monthly_closure_trends.png)
+
+### Monthly complaint volume
+
+![Monthly demand](visuals/tableau/02_monthly_complaints_volume.png)
+
+</details>
+
+<details>
+<summary><b>03 — Operational Outcomes</b></summary>
+
+### Closure outcomes by waiting time
+
+![Closure outcomes](visuals/tableau/03_closure_outcomes.png)
+
+</details>
+
+<br>
+
+**[Explore the complete visualisation gallery →](visuals/README.md)**
+
+*Interactive Tableau dashboards are currently in development.*
 
 ## Analytical Methodology
 
