@@ -72,12 +72,27 @@ weekday afternoon periods.
 **Interactive functionality:** Parameter-driven metric selection
 between complaint volume and median closure time.
 
+---
 
+## 05. Community District Disparities
+
+**Objective:** Investigate geographical disparities at the
+community district level, beyond borough-level comparisons.
+
+![Community district ranking](05_district_ranking.png)
+
+**Key finding:** Bronx Community District 12 exhibits the
+longest median and 90th-percentile closure times among
+eligible districts.
+
+**Interactive functionality:** Dynamic Top N ranking,
+borough filtering and median/P90 metric selection.
+
+**Methodology:** Only districts with at least 500 recorded
+complaints are included.
 ---
 ## Upcoming Visualisations
 
-- 04 — Weekday and hourly demand patterns
-- 05 — Community district rankings
 - 06 — Bronx CB12 demand surge
 - 07 — Household income and closure-time association
 - 08 — Adjusted borough regression estimates
