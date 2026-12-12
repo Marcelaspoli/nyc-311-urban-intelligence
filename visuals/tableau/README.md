@@ -57,7 +57,23 @@ a higher proportion of complaints recorded as having no evidence
 and a lower proportion recording action taken.
 
 ---
+## 04. Temporal Demand & Closure Patterns
 
+**Objective:** Identify temporal variations in complaint demand
+and administrative closure times across weekdays and hours.
+
+![Temporal heatmap](04_temporal_heatmap.png)
+![Temporal closure times heatmap](04b_temporal_closure_heatmap.png)
+
+**Key finding:** Complaint demand peaks during late-night weekend
+hours, while the longest median closure times occur during
+weekday afternoon periods.
+
+**Interactive functionality:** Parameter-driven metric selection
+between complaint volume and median closure time.
+
+
+---
 ## Upcoming Visualisations
 
 - 04 — Weekday and hourly demand patterns
@@ -77,4 +93,3 @@ Observed statistical associations do not establish causation.
 
 **Data sources:** NYC Open Data and US Census Bureau.
 
-[← Back to project overview](README.md)
